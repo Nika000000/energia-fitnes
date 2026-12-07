@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Фітнес-клуб «Енергія» — Абонементи</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="shapca">
+  <div class="shapca-box">
+    <a href="index.html" class="logo">ЕНЕРГІЯ</a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Головна</a>
+      <a href="workouts.html" class="nav-link">Тренування</a>
+      <a href="prices.html" class="nav-link active">Абонементи</a>
+    </nav>
+  </div>
+</header>
+
+<main class="golovna-baner">
+  <div class="baner-text">
+    <h1 class="page-title">Наші абонементи</h1>
+    <p class="page-subtitle">Обери зручний тарифний план та запишись на перше заняття.</p>
+
+    <div class="ciny-grid">
+      <div class="ciny-card">
+        <h3>Базовий</h3>
+        <div class="cina">800 грн <span>/ міс</span></div>
+        <ul class="ciny-list">
+          <li>Тренажерний зал (07:00 - 16:00)</li>
+          <li>1 вступний інструктаж</li>
+          <li>Доступ до роздягальні та душу</li>
+        </ul>
+        <a href="#booking-form" class="btn">Обрати тариф</a>
+      </div>
+
+      <div class="ciny-card popularny">
+        <span class="hit-badge">Хіт продажів</span>
+        <h3>Стандарт</h3>
+        <div class="cina">1200 грн <span>/ міс</span></div>
+        <ul class="ciny-list">
+          <li>Тренажерний зал (весь день)</li>
+          <li>Групові тренування (8 занять)</li>
+          <li>Відвідування сауни</li>
+          <li>Заморозка на 7 днів</li>
+        </ul>
+        <a href="#booking-form" class="btn">Обрати тариф</a>
+      </div>
+
+      <div class="ciny-card">
+        <h3>Безліміт</h3>
+        <div class="cina">1800 грн <span>/ міс</span></div>
+        <ul class="ciny-list">
+          <li>Безліміт на зал та групові заняття</li>
+          <li>Сауна без обмежень</li>
+          <li>2 персональні тренування</li>
+          <li>Заморозка на 14 днів</li>
+        </ul>
+        <a href="#booking-form" class="btn">Обрати тариф</a>
+      </div>
+    </div>
+
+    <section id="booking-form" class="form-section">
+      <h2 class="section-title">Залишити заявку на тренування</h2>
+      <form class="booking-form" action="#" method="post">
+        <div class="pole">
+          <label for="user-name">Ваше ім'я:</label>
+          <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім'я" required>
+        </div>
+
+        <div class="pole">
+          <label for="user-phone">Номер телефону:</label>
+          <input type="tel" id="user-phone" name="phone" placeholder="+38 (0__) ___-__-__" required>
+        </div>
+
+        <div class="pole">
+          <label for="tariff-select">Оберіть абонемент:</label>
+          <select id="tariff-select" name="tariff">
+            <option value="trial">Безкоштовне пробне тренування</option>
+            <option value="basic">Базовий (800 грн)</option>
+            <option value="standard" selected>Стандарт (1200 грн)</option>
+            <option value="unlimited">Безліміт (1800 грн)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="knopka knopka-shyroka">Відправити заявку</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="kontakty">
+    <div>Адреса: вул. Спортивна, 15</div>
+    <div>Графік: Пн-Нд 07:00 - 22:00</div>
+    <div>Тел: +38 (099) 123-45-67</div>
+    <div> 2026 Фітнес-клуб «Енергія»</div>
+  </div>
+</footer>
+
+</body>
+</html>
